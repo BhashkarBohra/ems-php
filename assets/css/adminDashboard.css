@@ -1,0 +1,84 @@
+.admin-dash {
+    width: 100%;
+}
+
+.admin-dash-boxes {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.admin-dash-Second-boxes {
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.admin-dash-container {
+    border-radius: 8px;
+    display: flex;
+    background-color: #e4e3e3;
+
+    background-color: #ffffff;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.admin-dash-icon {
+    font-size: 1.5rem;
+    padding: 1rem;
+    background-color: #1d3557;
+    color: white;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.admin-dash-content {
+    font-size: 1.125rem;
+    padding: 0.5rem 1rem;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.admin-dash-content p {
+    font-weight: 600;
+}
+
+.admin-dash-content h3 {
+    color: rgb(62, 62, 62);
+}
+
+.h1-center {
+    text-align: center;
+    max-width: 1000px;
+}
+
+.bg-red {
+    background-color: #AB0866;
+}
+
+.bg-yellow {
+    background-color: #ff8533;
+}
+
+.bg-green {
+    background-color: #0f766e;
+}
+
+@media (min-width: 768px) {
+    .admin-dash-boxes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .admin-dash-Second-boxes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .admin-dash-content h3 {
+        font-size: clamp(14px, 2vw, 22px);
+    }
+}

@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Outfit;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.loginPopup{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #e9e9e9;
+    display: grid;
+}
+
+.login-back{
+    position: absolute;
+    z-index: 1;
+    top: 10px;
+    left: 10px;
+    width: 70px;
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #1d3557;
+    color: #02544d;
+    cursor: pointer;
+}
+
+.login-back:hover{
+    left: 13px;
+    background-color: #1d3557a5;
+    color: white;
+}
+
+.login-form{
+    place-self: center;
+    width: max(23vw,350px);
+    color: #1d3557;
+    background-color: #ffffff;
+    box-shadow: 1px 1px 7px #939393;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 25px 30px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.login-title{
+    text-align: center;
+}
+
+.error{
+    color:red; 
+    text-align:center;
+}
+
+.login-popup-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 18px;
+    color: #293a51;
+}
+
+.login-popup-inputs input{
+    outline: none;
+    border: 1px solid #a8dadc;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.login-form button{
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    color: #f1faee;
+    background-color: #0f766e;
+    font-size: 15px;
+    cursor: pointer;
+}
